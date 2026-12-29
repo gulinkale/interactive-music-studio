@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# JavaScript
+node_modules/
+dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Raw audio and media
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.mp4
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Logs
+*.log
