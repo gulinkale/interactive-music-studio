@@ -1,0 +1,51 @@
+main { width: min(580px, 92%); margin: auto; padding: 30px 0 }
+header, button, .row, .detail { display: flex; align-items: center; gap: 10px }
+header { font-weight: 700; letter-spacing: -.4px; margin-bottom: 30px }
+h1 { font-size: clamp(30px, 5vw, 38px); letter-spacing: -.045em }
+p, footer, .detail { color: #645f79 }
+p { margin: 5px 0 22px; line-height: 1.5 }
+.panel { padding: clamp(14px, 4vw, 24px); background: white; border: 1px solid #e3e1ee; border-radius: 26px; box-shadow: 0 12px 38px #2417540b }
+.display {
+  color: white;
+  background: radial-gradient(ellipse at 50% 125%, #6043b7, transparent 70%), #211d3a;
+  border-radius: 17px;
+  padding: 18px;
+}
+.row, .detail { justify-content: space-between; font-size: 13px }
+.row { color: #e1dafa }
+[role=status]::before { content: ''; display: inline-block; width: 8px; height: 8px; background: #b3adc8; border-radius: 50%; margin-right: 8px }
+[role=status].live::before { background: #60e5ba }
+.instrument { position: relative; max-width: 400px; margin: 8px auto 0 }
+.instrument svg { display: block; width: 100% }
+.dial { fill: currentColor; color: #e2def6; font-size: 15px; font-weight: 550; text-anchor: middle }
+.needle { position: absolute; inset: 0 }
+.good { color: #64e9b0 }
+.mild { color: #ffda60 }
+.far { color: #ff737d }
+.neutral { color: #cdc8e6 }
+.neutral .dial path { color: #827aa5 }
+.gauge { text-align: center }
+.deviation { color: white; font-size: clamp(32px, 7vw, 42px); line-height: 1.2; font-weight: 700 }
+.deviation span { font-size: 18px; font-weight: 500 }
+.feedback { margin-top: 3px; font-weight: 600 }
+.label { color: #d7cafa; font-size: 12px; text-transform: uppercase; letter-spacing: .12em }
+.comparison {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  text-align: center;
+  margin: 18px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid #ffffff30;
+}
+.comparison div + div { border-left: 1px solid #ffffff30 }
+.comparison b { display: block; margin-top: 4px; font-size: clamp(14px, 4vw, 18px) }
+.detail { margin: 18px 0 21px }
+[role=alert] { color: #a32338; font-size: 14px }
+button { width: 100%; justify-content: center; border-radius: 13px; padding: 15px; background: #6042ce; color: white; font-weight: 650; border: 0 }
+button:hover { background: #5032b7 }
+footer { text-align: center; font-size: 13px; margin-top: 17px }
+@media (max-width: 480px) {
+  main { padding: 18px 0 }
+  header { margin-bottom: 18px }
+  .detail { font-size: 12px }
+}

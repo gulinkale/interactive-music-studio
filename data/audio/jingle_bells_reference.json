@@ -1,0 +1,313 @@
+{
+  "sample_rate": 48000,
+  "bpm": 120,
+  "duration_seconds": 34.0,
+  "notes": [
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 1.0,
+      "end_seconds": 1.47
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 1.5,
+      "end_seconds": 1.97
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 2.0,
+      "end_seconds": 2.97
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 3.0,
+      "end_seconds": 3.47
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 3.5,
+      "end_seconds": 3.97
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 4.0,
+      "end_seconds": 4.97
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 5.0,
+      "end_seconds": 5.47
+    },
+    {
+      "note": "G4",
+      "frequency_hz": 391.995436,
+      "start_seconds": 5.5,
+      "end_seconds": 5.97
+    },
+    {
+      "note": "C4",
+      "frequency_hz": 261.625565,
+      "start_seconds": 6.0,
+      "end_seconds": 6.47
+    },
+    {
+      "note": "D4",
+      "frequency_hz": 293.664768,
+      "start_seconds": 6.5,
+      "end_seconds": 6.97
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 7.0,
+      "end_seconds": 8.97
+    },
+    {
+      "note": "F4",
+      "frequency_hz": 349.228231,
+      "start_seconds": 9.0,
+      "end_seconds": 9.47
+    },
+    {
+      "note": "F4",
+      "frequency_hz": 349.228231,
+      "start_seconds": 9.5,
+      "end_seconds": 9.97
+    },
+    {
+      "note": "F4",
+      "frequency_hz": 349.228231,
+      "start_seconds": 10.0,
+      "end_seconds": 10.47
+    },
+    {
+      "note": "F4",
+      "frequency_hz": 349.228231,
+      "start_seconds": 10.5,
+      "end_seconds": 10.97
+    },
+    {
+      "note": "F4",
+      "frequency_hz": 349.228231,
+      "start_seconds": 11.0,
+      "end_seconds": 11.47
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 11.5,
+      "end_seconds": 11.97
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 12.0,
+      "end_seconds": 12.22
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 12.25,
+      "end_seconds": 12.47
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 12.5,
+      "end_seconds": 12.97
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 13.0,
+      "end_seconds": 13.47
+    },
+    {
+      "note": "D4",
+      "frequency_hz": 293.664768,
+      "start_seconds": 13.5,
+      "end_seconds": 13.97
+    },
+    {
+      "note": "D4",
+      "frequency_hz": 293.664768,
+      "start_seconds": 14.0,
+      "end_seconds": 14.47
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 14.5,
+      "end_seconds": 14.97
+    },
+    {
+      "note": "D4",
+      "frequency_hz": 293.664768,
+      "start_seconds": 15.0,
+      "end_seconds": 15.97
+    },
+    {
+      "note": "G4",
+      "frequency_hz": 391.995436,
+      "start_seconds": 16.0,
+      "end_seconds": 16.97
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 17.0,
+      "end_seconds": 17.47
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 17.5,
+      "end_seconds": 17.97
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 18.0,
+      "end_seconds": 18.97
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 19.0,
+      "end_seconds": 19.47
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 19.5,
+      "end_seconds": 19.97
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 20.0,
+      "end_seconds": 20.97
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 21.0,
+      "end_seconds": 21.47
+    },
+    {
+      "note": "G4",
+      "frequency_hz": 391.995436,
+      "start_seconds": 21.5,
+      "end_seconds": 21.97
+    },
+    {
+      "note": "C4",
+      "frequency_hz": 261.625565,
+      "start_seconds": 22.0,
+      "end_seconds": 22.47
+    },
+    {
+      "note": "D4",
+      "frequency_hz": 293.664768,
+      "start_seconds": 22.5,
+      "end_seconds": 22.97
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 23.0,
+      "end_seconds": 24.97
+    },
+    {
+      "note": "F4",
+      "frequency_hz": 349.228231,
+      "start_seconds": 25.0,
+      "end_seconds": 25.47
+    },
+    {
+      "note": "F4",
+      "frequency_hz": 349.228231,
+      "start_seconds": 25.5,
+      "end_seconds": 25.97
+    },
+    {
+      "note": "F4",
+      "frequency_hz": 349.228231,
+      "start_seconds": 26.0,
+      "end_seconds": 26.47
+    },
+    {
+      "note": "F4",
+      "frequency_hz": 349.228231,
+      "start_seconds": 26.5,
+      "end_seconds": 26.97
+    },
+    {
+      "note": "F4",
+      "frequency_hz": 349.228231,
+      "start_seconds": 27.0,
+      "end_seconds": 27.47
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 27.5,
+      "end_seconds": 27.97
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 28.0,
+      "end_seconds": 28.22
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 28.25,
+      "end_seconds": 28.47
+    },
+    {
+      "note": "E4",
+      "frequency_hz": 329.627557,
+      "start_seconds": 28.5,
+      "end_seconds": 28.97
+    },
+    {
+      "note": "G4",
+      "frequency_hz": 391.995436,
+      "start_seconds": 29.0,
+      "end_seconds": 29.47
+    },
+    {
+      "note": "G4",
+      "frequency_hz": 391.995436,
+      "start_seconds": 29.5,
+      "end_seconds": 29.97
+    },
+    {
+      "note": "F4",
+      "frequency_hz": 349.228231,
+      "start_seconds": 30.0,
+      "end_seconds": 30.47
+    },
+    {
+      "note": "D4",
+      "frequency_hz": 293.664768,
+      "start_seconds": 30.5,
+      "end_seconds": 30.97
+    },
+    {
+      "note": "C4",
+      "frequency_hz": 261.625565,
+      "start_seconds": 31.0,
+      "end_seconds": 32.97
+    }
+  ]
+}
