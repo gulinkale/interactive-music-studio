@@ -1,62 +1,117 @@
 # Interactive Music Studio
 
-> **Project status:** M0 — Definition and preparation. The application is not implemented yet.
+**Project status:** Work in progress — M1: Proof of Concept
 
 ## Overview
 
-Interactive Music Studio is a planned web application that combines gesture-controlled music creation with real-time vocal pitch feedback. It aims to let users accompany songs using hand gestures while singing, without requiring a physical instrument or prior musical knowledge.
+Interactive Music Studio is a web application under development that combines gesture-controlled music creation with real-time vocal pitch feedback.
 
-This is a personal software engineering learning and portfolio project, not a commercial product.
+The goal is to enable users to accompany songs using hand gestures while singing, without requiring a physical instrument or prior musical knowledge.
+
+## Current Features
+
+- Real-time microphone input and audio analysis
+- Monophonic pitch detection using the McLeod Pitch Method (MPM)
+- Frequency-to-note conversion
+- Pitch deviation measurement in cents
+- Interactive pitch deviation gauge with visual feedback
+- Microphone permission and lifecycle management
+- Silence and pitch clarity filtering
 
 ## Planned Features
 
-| Mode | Intended experience |
+| Mode | Intended Experience |
 | --- | --- |
-| Music Mode | Create music freely using hand gestures or follow visual chord cues for a selected song. Practice mode waits for the correct gesture; real-time mode follows the song timeline. |
-| Vocal Mode | Sing along with the original song or an instrumental backing track and receive live pitch deviation feedback against the song's reference melody. |
-| Performance Mode | Play chords with hand gestures and sing simultaneously, with synchronized visual cues and vocal feedback. The accompaniment consists of user-triggered synthesizer sounds. |
+| Music Mode | Gesture-controlled music creation with free play and guided chord accompaniment. |
+| Vocal Mode | Real-time vocal pitch feedback against a song's reference melody, with original and instrumental playback options. |
+| Performance Mode | Simultaneous gesture-controlled accompaniment and singing with synchronized feedback. |
 
-Additional MVP goals include automatic chord, tempo and vocal melody extraction from supported, authorized songs; a pitch deviation gauge; and line-synchronized lyrics where suitable licensed data is available.
+Additional planned capabilities include audio source separation, automatic vocal melody and chord extraction, tempo analysis, and synchronized lyrics where authorized data is available.
 
-## Technical Focus
+## Technology Stack
 
-- Computer vision and gesture recognition
-- Digital sound synthesis and audio signal processing
-- Automatic music transcription and source separation
-- Real-time feedback and synchronization
-- Web development, API integration and data management
-- Modular design, testing and performance measurement
+| Technology | Purpose |
+| --- | --- |
+| React | User interface |
+| TypeScript | Frontend development |
+| Vite | Development and build tooling |
+| Web Audio API | Real-time microphone and audio processing |
+| Pitchy | MPM-based pitch detection |
+| Python | Audio processing and technical experiments |
+| NumPy | Numerical and signal processing |
+| Librosa | Audio analysis and pitch detection experiments |
+| SoundFile | Audio file processing |
+| Jamendo API | Music catalog access experiments |
 
-The technology stack will be selected through feasibility experiments. No candidate library or model is considered a confirmed dependency yet.
+Additional technologies will be evaluated through feasibility experiments.
 
-## Development Roadmap
+## Technical Evaluation
 
-| Milestone | Goal | Status |
-| --- | --- | --- |
-| M0 | Definition and preparation | Planning |
-| M1 | Proof of concept: validate critical technical capabilities | Planned |
-| M2 | Functional prototype: integrate core components | Planned |
-| M3 | Minimum viable product: usable local application | Planned |
-| M4 | Enhanced application | Optional |
-| M5 | Quality and reliability improvements | Optional |
-| M6 | Continuous improvement | Optional |
+YIN and MPM pitch detection algorithms were evaluated using controlled synthetic audio and 40 recordings from the Vocadito dataset.
 
-The primary target is a locally runnable M3 MVP. Development and testing are planned on a MacBook Pro M3 with 16 GB RAM, without paid services. Public deployment is not required.
+MPM was selected for real-time pitch detection based on its accuracy, detection coverage, and computational performance.
+
+The selected configuration achieved the following results on the Vocadito benchmark:
+
+| Metric | Result |
+| --- | ---: |
+| Pitch accuracy within ±25 cents | 92.27% |
+| Pitch accuracy within ±50 cents | 93.77% |
+| Voiced detection rate | 95.19% |
+| False positive rate | 3.27% |
+
+These results describe the evaluated dataset and configuration, not guaranteed performance across all recording conditions.
+
+Further experimental results:
+
+- [Pitch detection benchmark](frontend/benchmark_results.md)
+- [MPM clarity threshold evaluation](mpm_clarity_results.md)
 
 ## Getting Started
 
-Installation and usage instructions will be added once a reproducible implementation is available. There is currently no runnable application or demo to install.
+### Requirements
 
-## Project Documentation
+- Node.js 24
+- npm
+- A modern browser with microphone access
 
-The development documentation is maintained in Turkish, with standard English technical terminology.
+### Run the Application
 
-- [Project Definition](docs/PROJECT_DEFINITION.md) — scope, requirements, constraints and success criteria.
-- [Development Workflow](docs/DEVELOPMENT_WORKFLOW.md) — engineering and learning practices.
-- [Roadmap](docs/ROADMAP.md) — milestones, dependencies and acceptance criteria.
-- [Learning Tracker](docs/LEARNING_TRACKER.md) — competency goals and demonstrated learning outcomes.
-- [Agent Instructions](AGENTS.md) — repository-specific AI collaboration rules.
+From the repository root:
+
+```bash
+cd frontend
+npm ci
+npm run dev
+```
+
+Open the local URL displayed in the terminal and allow microphone access when prompted.
+
+### Build and Code Quality
+
+```bash
+npm run build
+npm run lint
+```
+
+## Development Roadmap
+
+| Milestone | Status |
+| --- | --- |
+| Project definition and preparation | Initial setup completed |
+| Real-time vocal pitch analysis | Implemented |
+| Audio source separation | Planned |
+| Automatic vocal melody extraction | Planned |
+| Song-specific vocal feedback | Planned |
+| Hand gesture recognition | Planned |
+| Gesture-controlled sound synthesis | Planned |
+| Integrated music and performance modes | Planned |
+| Testing and quality improvements | Ongoing |
 
 ## Media and Licensing
 
-Only songs and media authorized for the intended access, processing and playback will be used. Third-party libraries, models and data sources will be evaluated for license compatibility before adoption. A repository license has not yet been selected.
+Third-party audio recordings, datasets, model weights, and API credentials are not included in this repository.
+
+External media and technologies are evaluated for their intended use and licensing requirements.
+
+A repository license has not yet been selected.
