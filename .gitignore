@@ -36,3 +36,7 @@ dist/
 
 # External benchmark datasets
 /data/audio/vocadito/
+
+#agents/skills
+/AGENTS.md
+/docs
