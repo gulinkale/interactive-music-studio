@@ -28,6 +28,7 @@ dist/
 # Model weights
 *.pt
 *.pth
+*.th
 *.onnx
 *.safetensors
 

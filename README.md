@@ -41,6 +41,7 @@ Additional planned capabilities include audio source separation, automatic vocal
 | NumPy | Numerical and signal processing |
 | Librosa | Audio analysis and pitch detection experiments |
 | SoundFile | Audio file processing |
+| Demucs 4.1.0 and PyTorch 2.16.0 | Local vocal separation experiments |
 | Jamendo API | Music catalog access experiments |
 
 Additional technologies will be evaluated through feasibility experiments.
@@ -74,6 +75,38 @@ Further experimental results:
 - Node.js 24
 - npm
 - A modern browser with microphone access
+
+### Local vocal separation (Python 3.14.2)
+
+From the repository root, install the pinned dependencies in the project environment
+with `.venv/bin/python -m pip install -r requirements.txt`. The first call may download
+the htdemucs weights. Use authorized local audio and a new output directory per call.
+
+The default input is MP3 (Layer III). Mono or stereo PCM and floating-point WAV
+are also supported. Accepted input rates in Hz are 8000, 11025, 12000, 16000,
+22050, 24000, 32000, 44100, 48000, 88200, 96000, 176400 and 192000.
+Other rates raise a ValueError before decoding to bound Julius resampling kernel size.
+The decoder must return at least two frames with finite samples.
+Analysis uses the decoded frame count. A metadata mismatch logs a warning for MP3
+and raises an error for WAV. Download integrity checks are deferred to the download layer.
+
+```python
+from vocal_analysis.separation import VocalSeparator
+
+with VocalSeparator() as separator:
+    result = separator.separate("data/audio/1045016.mp3", "data/separated/1045016")
+    print(result.vocals, result.no_vocals, result.device, result.elapsed_seconds)
+```
+
+Reuse the instance sequentially. Pass `progress=callback` for approximate progress
+from 0 to 1 and `cancel=event` for a `threading.Event` checked between processing
+steps and at chunk boundaries. Cancellation raises `concurrent.futures.CancelledError`.
+Both files are stereo Float32 WAV at the model rate (44.1 kHz). MPS is preferred,
+with one CPU retry for recognized device failures.
+
+Run `.venv/bin/python -m unittest discover -s tests -v`. Prefix the command with
+`HF_HUB_OFFLINE=1` to include the integration test using cached weights and the
+local MP3 above.
 
 ### Run the Application
 
@@ -111,6 +144,11 @@ npm run lint
 ## Media and Licensing
 
 Third-party audio recordings, datasets, model weights, and API credentials are not included in this repository.
+
+[Demucs code](https://github.com/facebookresearch/demucs/blob/main/LICENSE) is MIT licensed.
+The [htdemucs model card](https://huggingface.co/adefossez/HTDemucs) gives no separate
+license grant for weight `955717e8`. The [maintainer's earlier guidance](https://github.com/facebookresearch/demucs/issues/327#issuecomment-1134828611)
+limits weights to scientific purposes. Keep evaluation local and verify rights before other use.
 
 External media and technologies are evaluated for their intended use and licensing requirements.
 
